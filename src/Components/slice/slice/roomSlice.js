@@ -1,7 +1,7 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
-const CLIENTAPI = "https://bahiroom-backend.onrender.com/api/room";
+const CLIENTAPI = import.meta.env.VITE_API_ROOM ;
 
 export const fetchRooms = createAsyncThunk("rooms/fetchRooms", async () => {
     try {
